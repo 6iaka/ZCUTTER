@@ -1,0 +1,23 @@
+{
+  "textOverlays": [
+    {
+      "id": "1749044570669",
+      "text": "This game is FIRE!",
+      "position": {
+        "x": 84,
+        "y": 60
+      },
+      "fontSize": 24,
+      "color": "#000000",
+      "fontFamily": "Playfair Display, serif",
+      "fontWeight": "normal",
+      "textAlign": "left",
+      "textShadow": "2px 2px 4px rgba(0,0,0,0.5)",
+      "opacity": 1,
+      "rotation": 0,
+      "backgroundColor": "#ffffff",
+      "padding": 4,
+      "borderRadius": 7
+    }
+  ]
+}

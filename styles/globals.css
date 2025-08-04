@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities; 
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Press+Start+2P&family=Special+Elite&family=Dancing+Script:wght@400;700&family=Indie+Flower&family=Cormorant+Garamond:wght@400;700&family=Quicksand:wght@400;700&family=Share+Tech+Mono&family=Permanent+Marker&family=Roboto+Slab:wght@400;700&family=Orbitron:wght@400;700&display=swap');
+
+/* Add @font-face for custom fonts if you upload them to public/fonts */
+/* Example:
+@font-face {
+  font-family: 'CuriousCat';
+  src: url('/fonts/CuriousCat.ttf') format('truetype');
+}
+*/ 
